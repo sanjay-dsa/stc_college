@@ -1,5 +1,5 @@
  import React from 'react'
-import './Programs.css'
+import './programs.css'
 import progarm1 from '../../assets/prg1.jpg'
 import progarm2 from '../../assets/prg2.jpg'
 import progarm3 from '../../assets/prg3.jpg'
